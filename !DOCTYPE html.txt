@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shafeeque Capital</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #0b0f1a;
+            color: white;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            color: gold;
+        }
+        .btn {
+            background: gold;
+            color: black;
+            padding: 15px 25px;
+            border: none;
+            font-size: 18px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        .card {
+            background: #1a1f2e;
+            padding: 20px;
+            margin: 20px auto;
+            width: 300px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Shafeeque Capital</h1>
+<p>Trade Smart. Build Wealth.</p>
+
+<div class="card">
+    <h3>📈 Gold Signal</h3>
+    <p>BUY XAUUSD @ 2350</p>
+    <p>Target: 2365 | SL: 2340</p>
+</div>
+
+<button class="btn" onclick="tradeNow()">Trade Now</button>
+
+<script>
+function tradeNow() {
+    alert("Connect this button with FYERS API");
+    // Here FYERS API code will come
+}
+</script>
+
+</body>
+</html>
